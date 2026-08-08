@@ -85,24 +85,23 @@
 
 ## 🚀 Featured Projects
 
-> 💡 *Replace the placeholders below with your real repos. Each card links to the project and shows the tech used.*
-
 <div align="center">
 
 | 📱 Project | 📝 Description | 🔗 Link | 🏷️ Stack |
 |-----------|---------------|--------|----------|
-| **My First Flutter App** | A clean UI demo showcasing layouts, navigation, and state. | [View Repo](https://github.com/mostafasayed118?tab=repositories) | `Flutter` `Dart` |
-| **Task Manager** | A cross-platform to-do app with local persistence. | [View Repo](https://github.com/mostafasayed118?tab=repositories) | `Flutter` `SQLite` |
-| **Weather App** | Consumes a REST API to show live weather with a neat UI. | [View Repo](https://github.com/mostafasayed118?tab=repositories) | `Flutter` `REST` `Dio` |
+| **ChatterBox AI** | AI chat app (Gemini-style) with onboarding, light/dark themes and a chat UI built to connect to a secure backend AI proxy. | [View Repo](https://github.com/mostafasayed118/ChatterBox-AI-App) | `Flutter` `Gemini` `Dio` |
+| **UpTodo (TaskMate)** | Offline-first to-do app: date-timeline task board, Todo/Done filters, dark mode and reminder notifications. | [View Repo](https://github.com/mostafasayed118/todo-app) | `Flutter` `Riverpod` `SQLite` |
+| **ToDo App** | Cross-platform to-do app with a polished UpTodo-style UI and local persistence. | [View Repo](https://github.com/mostafasayed118/ToDo--App) | `Flutter` `Dart` |
+| **CookHub (Chef App)** | Chef/restaurant management app — auth, menu & meal management, bilingual (EN/AR), wired to a REST API. | [View Repo](https://github.com/mostafasayed118/Chef-App) | `Flutter` `Bloc` `Dio` `REST` |
+| **NutriFix** | All-in-one fitness & wellness app — workouts, meals, sleep, water, BMI, medicine reminders and Gemini AI meal/workout plans. | [View Repo](https://github.com/mostafasayed118/fitness-workout-app) | `Flutter` `Firebase` `Gemini` |
 
 </div>
 
-<!-- Replace YOUR_REPO below with actual repo names once you have them -->
-<!--
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mostafasayed118&repo=YOUR_REPO&theme=react&hide_border=true&bg_color=0D1117" alt="Pinned Repo" />
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=mostafasayed118&repo=ChatterBox-AI-App&theme=react&hide_border=true&bg_color=0D1117" alt="ChatterBox AI" />
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=mostafasayed118&repo=todo-app&theme=react&hide_border=true&bg_color=0D1117" alt="TaskMate" />
+  <img src="https://github-readme-stats.shion.dev/api/pin/?username=mostafasayed118&repo=Chef-App&theme=react&hide_border=true&bg_color=0D1117" alt="CookHub" />
 </p>
--->
 
 <br>
 
