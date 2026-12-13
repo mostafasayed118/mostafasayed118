@@ -1,194 +1,95 @@
-<!-- Banner / Animated Typing Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&center=true&vCenter=true&width=600&height=70&lines=Hi+There+%F0%9F%91%8B%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F;I'm+Mostafa+Sayed+%F0%9F%92%99;Junior+Flutter+Developer+%F0%9F%93%B1" alt="Typing SVG" />
+
+# Mustafa Sayed
+
+**Flutter Developer | Data Engineer**
+
+Cairo, Egypt · Open to work in Cairo (on-site / hybrid) and remote
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mustafasayed.my.id-0B1D2E?style=for-the-badge&logo=vercel&logoColor=white)](https://mustafasayed.my.id/en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mustafa--sayed11-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-sayed11/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-mustafasayed1181-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/mustafasayed1181)
+[![Gmail](https://img.shields.io/badge/Gmail-mustafasayed20002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustafasayed20002@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=mostafasayed118&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+<img src="https://img.shields.io/github/followers/mostafasayed118?label=Followers&style=social" alt="GitHub followers" />
+
 </div>
-
-<div align="center">
-  <img src="wave-banner.gif" alt="Mostafa Sayed — Junior Flutter Developer" width="100%" />
-</div>
-
-<!-- Profile Views + Followers -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mostafasayed118&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/mostafasayed118?label=Followers&style=social" alt="GitHub followers" />
-</div>
-
-<br>
-
-<!-- Badges Row -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Role-Junior%20Flutter%20Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Role" />
-  <img src="https://img.shields.io/badge/Focus-Mobile%20App%20Development-02569B?style=for-the-badge&logo=android&logoColor=white" alt="Focus" />
-  <img src="https://img.shields.io/badge/Learning-Dart%20%26%20Flutter-02569B?style=for-the-badge&logo=dart&logoColor=white" alt="Learning" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-2BB673?style=for-the-badge&logo=github&logoColor=white" alt="Open to collaboration" />
-</div>
-
-<br>
 
 ---
 
-# 👨‍💻 Mostafa Sayed
+## About
 
-> 📱 **Junior Flutter Developer** passionate about crafting beautiful, cross-platform mobile experiences. I love turning ideas into smooth, responsive apps with **Flutter & Dart**.
+Computer Science graduate (2024, Very Good with Honors) building production-grade Flutter apps and moving into data engineering. I care about measured quality: every project below ships with a real test suite, coverage numbers I can point to, and CI gates that stay green.
 
----
-
-## 📑 Table of Contents
-
-- [👨‍💻 About Me](#-about-me)
-- [🛠️ Tech Stack](#️-tech-stack)
-- [🚀 Featured Projects](#-featured-projects)
-- [📊 GitHub Stats](#-github-stats)
-- [🎓 Certifications](#-certifications)
-- [💼 Experience](#-experience)
-- [🤝 Connect With Me](#-connect-with-me)
+- Flutter developer with 2+ years building mobile apps, currently a Mobile App Development (Flutter) Intern at B DEVELOPER
+- Microsoft DEPI Data Engineer scholarship graduate (2025), preparing for the DP-700 Microsoft Fabric Data Engineer exam
+- Data Engineering intern at DataPath, and in the ITIDA Train to Hire Data Analytics track with Sprints
+- 9,000+ automated tests across my public projects
 
 ---
 
-## 👨‍💻 About Me
+## Featured Projects
 
-- 🔭 I'm currently building **mobile apps** with **Flutter** and expanding my portfolio.
-- 🌱 I'm learning **state management (Provider / Bloc / Riverpod)**, **Firebase**, and clean architecture.
-- 💡 I enjoy solving UI/UX challenges and making apps fast, accessible, and pixel-perfect.
-- 🤝 I'm open to **collaborating** on Flutter projects and open-source contributions.
-- ⚡ Fun fact: I can prototype an app idea into a running Flutter screen faster than I can explain it. 😄
-
-<br>
-
----
-
-## 🛠️ Tech Stack
-
-### 💙 Languages & Frameworks
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,cpp,java,kotlin,python" alt="Languages & Frameworks" />
-</div>
-
-### 🔧 Tools & Platforms
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=firebase,androidstudio,vscode,github,figma,postman,notion" alt="Tools & Platforms" />
-</div>
-
-### 📦 Badges
-<div align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</div>
-
-<br>
+| Project | What it is | Numbers | Stack |
+|---|---|---|---|
+| **[LegalHub](https://github.com/mostafasayed118/legalhub)** | Legal practice-management platform: matters, messaging, documents, invoicing, booking, attorney discovery, plus a legal library. 3 locales with full RTL. | 2,744 tests · 83.9% coverage · 71 screens · 35 migrations | Flutter · Supabase · Cubit · Clean Architecture |
+| **[Quran Yahdi](https://github.com/mostafasayed118/Quran-App)** | Offline-first Quran app: mushaf reader, recitation audio, prayer times, memorization tracking. Preparing for its first Google Play release. | 2,500+ tests · 85% coverage · 20 features | Flutter · Drift · Cubit |
+| **[Al Batal Elite](https://github.com/mostafasayed118/albatal-store-app)** | Fabric e-commerce app with payments, admin flows, and Arabic/English RTL. | 2,600+ tests · 97% coverage | Flutter · Supabase · BLoC · Paymob |
+| **[Nutrifix](https://github.com/mostafasayed118/nutrifix)** | Fitness and nutrition app: workouts, meals, sleep, water, medication reminders, AI-assisted plans. | 997 tests · 80% coverage | Flutter · Riverpod · Firebase · Drift |
+| **[flutter-notification-kit](https://github.com/mostafasayed118/flutter-notification-kit)** | Reusable local-notification kit for Flutter with OEM guidance, scheduling, and an in-app inbox. | 272 tests · 100% coverage | Flutter · Dart |
 
 ---
 
-## 🚀 Featured Projects
+## Data Engineering
+
+- **DEPI Microsoft Data Engineer Scholarship** (Aug to Dec 2025): SQL, Python, data warehousing, Azure, end-to-end capstone pipeline
+- **Microsoft Fabric**: preparing for DP-700, practice assessment passed at 94%
+- **Kaggle**: published a Movies Metadata dataset and pipeline (1,700+ downloads), batch ETL into SQL Server with a Medallion architecture migration path to Azure
+- **Tools**: Python, SQL, Microsoft Fabric, Azure Data Factory, Power BI, Excel
+
+---
+
+## Tech Stack
 
 <div align="center">
-
-| 📱 Project | 📝 Description | 🔗 Link | 🏷️ Stack |
-|-----------|---------------|--------|----------|
-| **ChatterBox AI** | AI chat app (Gemini-style) with onboarding, light/dark themes and a chat UI built to connect to a secure backend AI proxy. | [View Repo](https://github.com/mostafasayed118/ChatterBox-AI-App) | `Flutter` `Gemini` `Dio` |
-| **UpTodo (TaskMate)** | Offline-first to-do app: date-timeline task board, Todo/Done filters, dark mode and reminder notifications. | [View Repo](https://github.com/mostafasayed118/todo-app) | `Flutter` `Riverpod` `SQLite` |
-| **ToDo App** | Cross-platform to-do app with a polished UpTodo-style UI and local persistence. | [View Repo](https://github.com/mostafasayed118/ToDo--App) | `Flutter` `Dart` |
-| **CookHub (Chef App)** | Chef/restaurant management app — auth, menu & meal management, bilingual (EN/AR), wired to a REST API. | [View Repo](https://github.com/mostafasayed118/Chef-App) | `Flutter` `Bloc` `Dio` `REST` |
-| **NutriFix** | All-in-one fitness & wellness app — workouts, meals, sleep, water, BMI, medicine reminders and Gemini AI meal/workout plans. | [View Repo](https://github.com/mostafasayed118/fitness-workout-app) | `Flutter` `Firebase` `Gemini` |
-
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,postgres,firebase,supabase,git,github,figma,vscode,androidstudio,postman" alt="Tech stack" />
 </div>
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=mostafasayed118&repo=ChatterBox-AI-App&theme=react&hide_border=true&bg_color=0D1117" alt="ChatterBox AI" />
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=mostafasayed118&repo=todo-app&theme=react&hide_border=true&bg_color=0D1117" alt="TaskMate" />
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=mostafasayed118&repo=Chef-App&theme=react&hide_border=true&bg_color=0D1117" alt="CookHub" />
-</p>
-
-<br>
+**Mobile**: Flutter, Dart, Clean Architecture, BLoC/Cubit, Riverpod, Drift, Dio, go_router, get_it
+**Backend and data**: Supabase (Postgres, RLS, RPC), Firebase, Python, SQL, Microsoft Fabric, Azure
+**Quality**: unit and widget testing, coverage gates, GitHub Actions CI, code review
 
 ---
 
-## 📊 GitHub Stats
+## Experience
 
-<!-- Streak Stats -->
-<p align="center">
-  <img title="Streak Stats" alt="mostafasayed118's streak" src="https://streak-stats.demolab.com/?user=mostafasayed118&theme=dark&hide_border=true&background=0D1117&stroke=0000" />
-</p>
+| Role | Where | Period |
+|---|---|---|
+| Mobile App Development (Flutter) Intern | B DEVELOPER | Dec 2026 to present |
+| Data Engineering Intern | DataPath | Dec 2026 to present |
+| AI Code Reviewer | DataAnnotation (freelance) | Feb 2025 to present |
+| AI Trainer / Data Annotator | Alignerr (freelance) | Nov 2024 to present |
 
-<!-- GitHub Stats + Top Languages -->
+---
+
+## GitHub Stats
+
 <p align="center">
   <img alt="GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=mostafasayed118&show_icons=true&count_private=true&theme=react&hide_border=true" />
   &nbsp;&nbsp;
   <img alt="Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mostafasayed118&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true" />
 </p>
 
-<br>
-
----
-
-## 🎓 Certifications
-
-<details>
-<summary><b>📜 Click to expand my certifications</b></summary>
-
-- 🎓 **Flutter & Dart Bootcamp** — _Udemy_ (add link)
-- 🎓 **CS50: Introduction to Computer Science** — _Harvard edX_ (add link)
-- 🎓 **Git & GitHub Crash Course** — _freeCodeCamp_ (add link)
-
-> 💡 Add your real certificates and links here.
-
-</details>
-
-<br>
-
----
-
-## 💼 Experience
-
-<details>
-<summary><b>💼 Click to expand my experience</b></summary>
-
-| 🏢 Role | 🏛️ Company | 📅 Period |
-|--------|-----------|----------|
-| Junior Flutter Developer | _Freelance / Personal Projects_ | 2024 – Present |
-| Flutter Intern | _(Add company name)_ | _(Add dates)_ |
-
-> 💡 Describe what you built, the impact, and the technologies you used.
-
-</details>
-
-<br>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/mustafa-sayed11/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mustafasayed20002@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://t.me/al3tar2000">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="https://drive.google.com/drive/folders/1qT9IuM6uPJXKZXDaLdsRopzmv-opgrdF?usp=drive_link">
-    <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
-  </a>
-</div>
-
-<br>
-
----
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&center=true&vCenter=true&width=500&height=70&duration=3500&lines=Thanks+for+visiting+%E2%9D%A4%EF%B8%8F;Let's+build+something+cool!;Always+learning+%F0%9F%9A%80" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
-</div>
-
 <p align="center">
-  <sub>⭐ From <a href="https://github.com/mostafasayed118">mostafasayed118</a> — crafted with ❤️ and Flutter.</sub>
+  <img title="Streak Stats" alt="mostafasayed118's streak" src="https://streak-stats.demolab.com/?user=mostafasayed118&theme=dark&hide_border=true&background=0D1117&stroke=0000" />
 </p>
+
+---
+
+<div align="center">
+
+**Open to Flutter and Data Engineer roles in Cairo and remote.**
+Reach me on [LinkedIn](https://www.linkedin.com/in/mustafa-sayed11/) or at mustafasayed20002@gmail.com
+
+</div>
